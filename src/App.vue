@@ -6,7 +6,7 @@ import CourseList from "./components/CourseList.vue";
 
 import studentImage from "./assets/student.jpg";
 
-const studentName = "Juan Dela Cruz";
+const studentName = "Kevin Bohol";
 const program = "BS Information Technology";
 const yearLevel = "3rd Year";
 const course = "DC301 Web Systems";
